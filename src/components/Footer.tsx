@@ -24,7 +24,7 @@ export default function Footer() {
   <div className="flex items-center space-x-3 mb-4">
     {/* Logo Image */}
     <img
-      src="/images/Logo.png"   // ✅ place your logo in public/images/logo.png
+      src="/images/Logo.png"  
       alt="AfriEuropa News Logo"
       className="h-16 w-auto"
     />
